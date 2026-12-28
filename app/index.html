@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naveenkumar’s code, as a microchip</title>
+<meta name="description" content="Every program I’ve put on GitHub since 2020, drawn as one chip. Zoom in until you can read the code.">
+<meta name="theme-color" content="#0a0c0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23e3b04b' d='M4 0h2v16H4zM10 0h2v16h-2zM0 4h16v2H0zM0 10h16v2H0z'/%3E%3Cpath fill='%2316181a' d='M3 3h10v10H3z'/%3E%3Cpath fill='%2300f' d='M5 5h6v6H5z'/%3E%3C/svg%3E">
+<link rel="preload" href="font.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Sofia;src:url(font.ttf);font-weight:100 1000;font-display:swap}
+:root{--black:#0a0c0e;--plate:#16181a;--line:#34322c;--ink:#ece7da;--dim:#a39d8d;--gold:#e3b04b}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--black);color:var(--ink);font:500 18px/1.35 Sofia,sans-serif;overscroll-behavior:none}
+canvas{display:block;touch-action:none}
+#chip{position:fixed;inset:0;width:100%;height:100%;cursor:grab;outline-offset:-3px}
+#chip.drag{cursor:grabbing}#chip.over{cursor:pointer}
+a{color:var(--gold);text-underline-offset:3px}
+button,input{font:inherit;color:inherit;background:none;border:0;border-radius:0}
+button{cursor:pointer;min-height:44px;padding:0 14px;touch-action:manipulation}
+button:hover{color:var(--gold)}button:active{background:#25262a}
+:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.plate{position:fixed;background:var(--plate);border:1px solid var(--line)}
+#home{left:max(12px,env(safe-area-inset-left));top:12px;padding:10px 14px;color:var(--ink);text-decoration:none}#home:hover{color:var(--gold)}
+#find{right:12px;top:12px;width:min(300px,calc(100vw - 190px))}
+#find input{width:100%;height:46px;padding:0 14px}#find input::placeholder{color:var(--dim);opacity:1}
+#hits{list-style:none;padding:0;max-height:min(50vh,420px);overflow:auto}
+#hits button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;align-items:center;border-top:1px solid var(--line)}
+#hits span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#hits span:last-child,#none{color:var(--dim)}#none{padding:10px 14px;border-top:1px solid var(--line)}
+#bar{left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;white-space:nowrap}
+#bar button+button{border-left:1px solid var(--line)}#bar [aria-pressed=true]{color:var(--black);background:var(--gold)}
+#card{left:12px;bottom:76px;width:min(340px,calc(100vw - 24px));padding:16px 18px}
+#card h2{font-size:26px;font-weight:800;line-height:1.1;overflow-wrap:anywhere;padding-right:34px}#card p{color:var(--dim);margin:6px 0 10px}#card .shut{position:absolute;right:0;top:0;font-size:26px}
+#card button.go{padding:0 14px 0 0;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+#tip{pointer-events:none;padding:4px 10px;font-size:16px;white-space:nowrap}
+#hint{left:50%;bottom:78px;transform:translateX(-50%);padding:8px 14px;color:var(--dim);white-space:nowrap;transition:opacity .4s}
+#pong{position:fixed;inset:0;background:#00f;display:grid;place-items:center;clip-path:circle(0 at var(--x,50%) var(--y,50%));visibility:hidden;transition:clip-path .55s cubic-bezier(.22,1,.36,1),visibility 0s .55s}
+#pong.on{clip-path:circle(150% at var(--x,50%) var(--y,50%));visibility:visible;transition:clip-path .55s cubic-bezier(.22,1,.36,1)}
+#pong.won{background:#fff}#pong canvas,#pong img{width:min(100vw,calc((100dvh - 130px)*1.7857));height:auto;touch-action:none;cursor:none}
+#pong p{position:fixed;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));text-align:center;padding:0 16px;color:#fff;font-size:20px}#pong.won p{color:#111}#pong.won a,#pong.won p button{color:#00c}
+#pong p button{text-decoration:underline;text-underline-offset:3px;padding:0 4px;color:inherit}
+#pong .shut{position:fixed;right:8px;top:8px;color:#fff;background:#0009}#pong.won .shut{background:#111}
+[hidden]{display:none!important}
+@media(max-width:560px){body{font-size:17px}#bar button{padding:0 11px}#home{padding:10px}#zout,#zin{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<canvas id="chip" tabindex="0" role="application" aria-label="A microchip made of code. Arrow keys move, plus and minus zoom. Use the search box to find a program."></canvas>
+<a id="home" class="plate" href="https://github.com/NAVEEN2422008">Naveenkumar</a>
+<div id="find" class="plate"><input id="q" type="search" placeholder="Find a program" aria-label="Find a program" autocomplete="off" spellcheck="false"><ul id="hits" hidden></ul></div>
+<div id="card" class="plate" hidden></div>
+<div id="tip" class="plate" hidden></div>
+<div id="hint" class="plate"></div>
+<div id="bar" class="plate"><button data-layer="code" aria-pressed="true">Code</button><button data-layer="comments" aria-pressed="false">Comments</button><button data-layer="age" aria-pressed="false">Age</button><button id="play">Pong</button><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="all">Whole chip</button></div>
+<div id="pong" role="dialog" aria-label="Pong" inert><canvas width="1000" height="560"></canvas><img alt="The same game of Pong, with a white background at last" hidden><button class="shut">Back to the chip</button><p></p></div>
+<noscript><p class="plate" style="top:80px;left:12px;padding:16px">This needs JavaScript. <a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md">Here’s the version that doesn’t.</a></p></noscript>
+<script type="module">
+const W=9600,H=6400,T=400,DEEP=3,BLOB='https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/',$=s=>document.querySelector(s)
+const cv=$('#chip'),screen=cv.getContext('2d',{alpha:false}),spare=document.createElement('canvas').getContext('2d',{alpha:false}),still=matchMedia('(prefers-reduced-motion: reduce)'),{programs,cat,pages}=await(await fetch('programs.json')).json()
+let vw=0,vh=0,dpr=1,layer='code',before=null,fade=1,turned=0,cam={x:W/2,y:H/2,s:.1},goal=null,vel={x:0,y:0},picked=null,over=null,dirty=true,moved=false
+const fit=()=>Math.min(vw/9300,(vh-130)/6100),clamp=(v,a,b)=>Math.max(a,Math.min(b,v))
+const limit=k=>{k.s=clamp(k.s,fit()*.8,3.2);k.x=clamp(k.x,0,W);k.y=clamp(k.y,0,H);return k}
+function size(){const whole=!moved;vw=innerWidth;vh=innerHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=spare.canvas.width=vw*dpr;cv.height=spare.canvas.height=vh*dpr;if(whole)cam={x:W/2,y:H/2,s:fit()};limit(cam);dirty=true}
+
+/* pictures: only what is on screen is fetched, and the least recently seen are dropped */
+const tiles=new Map()
+function tile(l,z,x,y){const k=`${l}/${z}-${x}-${y}`;let t=tiles.get(k);if(t){tiles.delete(k);tiles.set(k,t);return t}
+  t=new Image;t.ok=false;t.onload=()=>{t.ok=true;dirty=true};t.onerror=()=>tiles.delete(k);t.src=`scope/${k}.webp`;tiles.set(k,t);if(tiles.size>420)tiles.delete(tiles.keys().next().value);return t}
+function paint(c,l){
+  const want=clamp(Math.ceil(Math.log2(cam.s*dpr)+DEEP-.35),0,DEEP),X=x=>Math.round(((x-cam.x)*cam.s+vw/2)*dpr),Y=y=>Math.round(((y-cam.y)*cam.s+vh/2)*dpr)
+  for(let z=0;z<=want;z++){const u=T*2**(DEEP-z),nx=W/u,ny=H/u,x0=clamp(Math.floor((cam.x-vw/2/cam.s)/u),0,nx-1),x1=clamp(Math.floor((cam.x+vw/2/cam.s)/u),0,nx-1),y0=clamp(Math.floor((cam.y-vh/2/cam.s)/u),0,ny-1),y1=clamp(Math.floor((cam.y+vh/2/cam.s)/u),0,ny-1)
+    if(z&&z<want-1)continue
+    for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const t=tile(l,z,x,y);if(t.ok)c.drawImage(t,X(x*u),Y(y*u),X((x+1)*u)-X(x*u),Y((y+1)*u)-Y(y*u))}}}
+function frame(){
+  if(goal){const g=goal;g.t=Math.min(1,(performance.now()-g.at)/g.ms);const e=1-(1-g.t)**4,s=g.a.s*(g.b.s/g.a.s)**e,f=Math.abs(1/g.b.s-1/g.a.s)>1e-6?(1/s-1/g.a.s)/(1/g.b.s-1/g.a.s):e;cam={x:g.a.x+(g.b.x-g.a.x)*f,y:g.a.y+(g.b.y-g.a.y)*f,s};if(g.t===1){goal=null;g.done?.()}dirty=true}
+  else if(!hands.size&&Math.hypot(vel.x,vel.y)>.05){cam.x-=vel.x/cam.s;cam.y-=vel.y/cam.s;vel.x*=.92;vel.y*=.92;limit(cam);dirty=true}
+  if(fade<1){fade=Math.min(1,(performance.now()-turned)/350);dirty=true}
+  if(dirty){dirty=false;const c=screen;for(const k of[screen,spare]){k.fillStyle='#0a0c0e';k.fillRect(0,0,cv.width,cv.height)}if(fade<1){paint(c,before);paint(spare,layer);c.globalAlpha=fade;c.drawImage(spare.canvas,0,0);c.globalAlpha=1}else paint(c,layer);for(const[p,w]of[[over,2],[picked,4]])if(p){const[a,b,e,f]=p.box;c.strokeStyle='#fff';c.lineWidth=w*dpr;c.strokeRect(((a-cam.x)*cam.s+vw/2)*dpr,((b-cam.y)*cam.s+vh/2)*dpr,(e-a)*cam.s*dpr,(f-b)*cam.s*dpr)}}
+  requestAnimationFrame(frame)}
+function fly(b,ms=900,done){moved=true;vel={x:0,y:0};limit(b);if(still.matches){cam=b;dirty=true;done?.();return}goal={a:{...cam},b,at:performance.now(),ms,done}}
+const flyTo=(p,done)=>{const[a,b,e,f]=p.box;fly({x:(a+e)/2,y:(b+f)/2,s:Math.min((vw-40)/(e-a),(vh-(vw<700?330:190))/(f-b),2.2)},1100,done)}
+const world=(x,y)=>[(x-vw/2)/cam.s+cam.x,(y-vh/2)/cam.s+cam.y],at=(x,y)=>{const[u,v]=world(x,y);return programs.find(p=>u>=p.box[0]&&u<=p.box[2]&&v>=p.box[1]&&v<=p.box[3])||null}
+function zoom(k,x=vw/2,y=vh/2,ms=0){const[u,v]=world(x,y),s=clamp((goal&&ms?goal.b.s:cam.s)*k,fit()*.8,3.2),b={x:u-(x-vw/2)/s,y:v-(y-vh/2)/s,s};if(ms)fly(b,ms);else{goal=null;moved=true;cam=limit(b);dirty=true}}
+
+function pick(p,push=true){picked=p;dirty=true;const k=$('#card');k.hidden=!p;$('#hint').hidden=true;if(push)history.replaceState(null,'',p?'#'+encodeURIComponent(p.name):location.pathname);if(!p)return
+  k.replaceChildren();const h=document.createElement('h2'),t=document.createElement('p'),a=document.createElement('a'),x=document.createElement('button');h.textContent=p.name;t.textContent=`${p.year}, ${p.lang}, ${p.files} file${p.files>1?'s':''}`;a.href=p.url;a.textContent=p.main?'Read about this project':'Open the code';x.className='shut';x.textContent='×';x.setAttribute('aria-label','Close');x.onclick=()=>pick(null);k.append(h,t)
+  if(p===programs[0]){const g=document.createElement('button');g.className='go';g.textContent='Run it';g.onclick=()=>pong();k.append(g)}k.append(a,x)}
+
+/* hands, wheel and keys */
+const hands=new Map();let press=null,last=null,pinch=0
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);hands.set(e.pointerId,[e.clientX,e.clientY]);goal=null;vel={x:0,y:0};press=hands.size===1?[e.clientX,e.clientY,performance.now()]:null;pinch=0;$('#tip').hidden=true}
+cv.onpointermove=e=>{if(!hands.has(e.pointerId)){if(e.pointerType==='mouse'){const p=at(e.clientX,e.clientY),t=$('#tip');if(p!==over){over=p;dirty=true;cv.classList.toggle('over',!!p)}t.hidden=!p;if(p){t.textContent=`${p.name}, ${p.year}`;t.style.left=clamp(e.clientX+16,0,vw-t.offsetWidth-8)+'px';t.style.top=clamp(e.clientY+18,0,vh-t.offsetHeight-8)+'px'}}return}
+  const o=hands.get(e.pointerId),n=[e.clientX,e.clientY];hands.set(e.pointerId,n)
+  if(hands.size===2){const[a,b]=[...hands.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]),mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;if(pinch){cam.x-=(mx-last[0])/cam.s;cam.y-=(my-last[1])/cam.s;zoom(d/pinch,mx,my)}pinch=d;last=[mx,my];return}
+  if(press&&Math.hypot(n[0]-press[0],n[1]-press[1])<6)return
+  press=null;moved=true;cv.classList.add('drag');vel={x:n[0]-o[0],y:n[1]-o[1]};cam.x-=vel.x/cam.s;cam.y-=vel.y/cam.s;limit(cam);dirty=true;$('#hint').hidden=true}
+cv.onpointerup=cv.onpointercancel=e=>{hands.delete(e.pointerId);pinch=0;cv.classList.remove('drag');if(e.type==='pointerup'&&press&&!hands.size){const[u,v]=world(e.clientX,e.clientY);if(u>=cat.box[0]&&u<=cat.box[2]&&v>=cat.box[1]&&v<=cat.box[3]&&cam.s>.25)location.href=BLOB+pages.doodle;else{const p=at(e.clientX,e.clientY);if(p){pick(p);if((p.box[2]-p.box[0])*cam.s<vw*.45||cam.s<.6)flyTo(p)}else pick(null)}}press=null}
+cv.onpointerleave=()=>{over=null;dirty=true;$('#tip').hidden=true}
+cv.addEventListener('wheel',e=>{e.preventDefault();vel={x:0,y:0};$('#hint').hidden=true;zoom(Math.exp(-clamp(e.deltaY*(e.deltaMode?16:1),-240,240)*(e.ctrlKey?.01:.0022)),e.clientX,e.clientY)},{passive:false})
+const CODE='up up down down left right left right'.split(' ');let typed=[]
+addEventListener('keydown',e=>{if($('#pong').classList.contains('on')){if(e.key==='Escape')leave();return}if(e.target.id==='q'){if(e.key==='Escape'){e.target.value='';search();e.target.blur()}return}
+  if(e.ctrlKey||e.metaKey||e.altKey)return
+  if(e.key.startsWith('Arrow')){const d=e.key.slice(5).toLowerCase();typed=[...typed,d].slice(-8);if(typed.join()===CODE.join()){location.href=BLOB+pages.start;return}const m=.22*vw/cam.s,b=goal?goal.b:cam;fly({s:b.s,x:b.x+(d==='right')*m-(d==='left')*m,y:b.y+(d==='down')*m-(d==='up')*m},260);e.preventDefault()}
+  else if(e.key==='+'||e.key==='=')zoom(1.6,undefined,undefined,260);else if(e.key==='-')zoom(1/1.6,undefined,undefined,260);else if(e.key==='0')whole();else if(e.key==='/'){e.preventDefault();$('#q').focus()}else if(e.key==='Escape')pick(null)})
+const whole=()=>{pick(null);fly({x:W/2,y:H/2,s:fit()},900,()=>moved=false)}
+$('#all').onclick=whole;$('#zin').onclick=()=>zoom(2,undefined,undefined,350);$('#zout').onclick=()=>zoom(.5,undefined,undefined,350);$('#play').onclick=()=>{pick(programs[0]);flyTo(programs[0],pong)}
+for(const b of document.querySelectorAll('[data-layer]'))b.onclick=()=>{if(b.dataset.layer===layer)return;before=layer;layer=b.dataset.layer;fade=still.matches?1:0;turned=performance.now();dirty=true;for(const o of document.querySelectorAll('[data-layer]'))o.setAttribute('aria-pressed',o===b)
+  const h=$('#hint');h.textContent={code:'Amber is JavaScript, teal is Python, blue is TypeScript, rust is HTML.',comments:'Only the notes written for people stay lit.',age:'Violet is 2020. Pale yellow is 2026.'}[layer];h.hidden=!!picked}
+
+function search(){const q=$('#q').value.trim().toLowerCase(),u=$('#hits');u.replaceChildren();u.hidden=!q;if(!q)return
+  const r=programs.filter(p=>`${p.name} ${p.year} ${p.lang}`.toLowerCase().includes(q));for(const p of r.slice(0,40)){const l=document.createElement('li'),b=document.createElement('button'),a=document.createElement('span'),y=document.createElement('span');a.textContent=p.name;y.textContent=p.year;b.append(a,y);b.onclick=()=>{$('#q').value='';search();pick(p);flyTo(p);document.activeElement.blur()};l.append(b);u.append(l)}
+  if(!r.length){const l=document.createElement('li');l.id='none';l.textContent='Nothing by that name. Try “game” or “python”.';u.append(l)}}
+$('#q').oninput=search;$('#q').onkeydown=e=>{if(e.key==='Enter')$('#hits button')?.click();if(e.key==='ArrowDown'){e.preventDefault();$('#hits button')?.focus()}}
+
+/* Pong: the 2020 program, finished. Fixed 120 steps a second, whatever the screen does. */
+const box=$('#pong'),pc=box.querySelector('canvas'),g=pc.getContext('2d'),img=box.querySelector('img'),say=box.querySelector('p');let run=0,hold=0
+function pong(){const b=programs[0].box;box.style.setProperty('--x',((b[0]+b[2])/2-cam.x)*cam.s+vw/2+'px');box.style.setProperty('--y',((b[1]+b[3])/2-cam.y)*cam.s+vh/2+'px');box.classList.remove('won');box.classList.add('on');box.inert=false;box.querySelector('.shut').focus({preventScroll:true});img.hidden=true;pc.hidden=false;$('#hint').hidden=true
+  const id=++run,st={me:220,cp:220,x:300,y:200,vx:3.1,vy:1.5,back:0,want:220,wait:90};let then=performance.now(),acc=0
+  const tell=()=>say.textContent=['You’re the paddle on the right. Return the ball three times.','One back. Two to go.','Two back. One to go.','Three back. Watch the computer.'][st.back];tell()
+  const aim=e=>{const r=pc.getBoundingClientRect();st.want=clamp((e.clientY-r.top)/r.height*560-60,0,440)};box.onpointermove=box.onpointerdown=aim
+  const end=(won)=>{run++;if(won){box.classList.add('won');img.src='pong/white.webp';img.hidden=false;pc.hidden=true;say.replaceChildren('You fixed it. The comment always said “set background to white”. ')}else say.replaceChildren('Missed it, so the background stays blue. ');const b=document.createElement('button');b.textContent=won?'Play again':'Try again';b.onclick=pong;say.append(b);b.focus({preventScroll:true})}
+  const step=()=>{if(hold)st.want=clamp(st.want+hold*4,0,440);st.me+=(st.want-st.me)*.3;if(st.wait-->0)return;const aimAt=st.y-60+(st.back>=3?150*(st.y>280?-1:1):0);st.cp=clamp(st.cp+clamp(aimAt-st.cp,-4.2,4.2),0,440);st.x+=st.vx;st.y+=st.vy;if(st.y<24&&st.vy<0||st.y>536&&st.vy>0)st.vy*=-1
+    if(st.vx>0&&st.x>=924&&st.x<960&&st.y>st.me-20&&st.y<st.me+140){st.x=924;st.back++;st.vx=-(3.1+st.back*.5);st.vy=(st.y-st.me-60)/22;tell()}
+    else if(st.vx<0&&st.x<=76&&st.back<3){st.x=76;st.vx=3.1+st.back*.5;st.vy=[1.5,-2.8,3.3][st.back]}
+    if(st.x>1030)end(false);else if(st.x<-30)end(true)}
+  const draw=()=>{g.fillStyle='#00f';g.fillRect(0,0,1000,560);g.fillStyle='#000';g.font='34px Sofia';g.fillText('hi',375,46);g.lineWidth=2;g.strokeStyle='#000';g.fillStyle='#f00';for(const[x,y]of[[22,st.cp],[948,st.me]]){g.fillRect(x,y,30,120);g.strokeRect(x,y,30,120)}g.beginPath();g.arc(st.x,st.y,24,0,7);g.fill();g.stroke()}
+  const loop=now=>{if(id!==run)return;acc+=Math.min(100,now-then);then=now;while(acc>=1000/120&&id===run){step();acc-=1000/120}if(id===run||!box.classList.contains('won'))draw();requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+function leave(){run++;hold=0;box.classList.remove('on');box.inert=true}
+box.querySelector('.shut').onclick=leave;addEventListener('keydown',e=>{if(box.classList.contains('on')&&(e.key==='ArrowUp'||e.key==='ArrowDown')){hold=e.key==='ArrowUp'?-1:1;e.preventDefault()}});addEventListener('keyup',e=>{if(e.key==='ArrowUp'||e.key==='ArrowDown')hold=0})
+
+addEventListener('resize',size);size();$('#hint').textContent=matchMedia('(pointer:coarse)').matches?'Pinch to zoom, drag to move, tap a program':'Scroll to zoom, drag to move, click a program'
+const h=decodeURIComponent(location.hash.slice(1)),first=h==='pong'?programs[0]:programs.find(p=>p.name===h);if(first){pick(first,false);flyTo(first,h==='pong'?pong:undefined)}
+requestAnimationFrame(frame)
+</script>
+</html>

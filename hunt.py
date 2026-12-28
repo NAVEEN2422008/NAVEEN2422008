@@ -13,7 +13,7 @@ KINDS = {  # who it is for, and a nudge
     'hardware': ('Hardware people', 'Start at the white dot. Some pins are gold, some aren’t.'),
     'data': ('Data people', '[noise.csv](noise.csv) isn’t noise.'),
     'designer': ('Designers', 'Win at Pong. Is that white all the same white?'),
-    'gamer': ('Gamers', 'The microscope’s arrows look switched off. Your thumbs know what to do.'),
+    'gamer': ('Gamers', 'Open the chip and use your arrow keys. Your thumbs know the rest.'),
     'explorer': ('Explorers', 'Chip designers hide drawings where nobody looks. So did I.'),
 }
 

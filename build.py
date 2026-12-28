@@ -33,9 +33,9 @@ def film(im, ps, out, flags):
     ms[-1] = 1900; last = frames[-1]; game = pong.draw(pong.START).resize((FW, round(FW * .56)), Image.LANCZOS); full = Image.new('RGB', (FW, FH), (0, 0, 255)); full.paste(game, (0, (FH - game.height) // 2))
     for i in range(1, 8):                               # the blue in that line spills out and becomes the program's screen
         r = (i / 7) ** 2 * 640; m = Image.new('L', (FW, FH)); ImageDraw.Draw(m).rectangle([FW / 2 - r, FH / 2 - r * .667, FW / 2 + r, FH / 2 + r * .667], fill=255); frames.append(Image.composite(full, last, m)); ms.append(60)
-    ms[-1] = 2600; frames += [Image.blend(full, whole, v) for v in (.33, .66)]; ms += [70, 70]
+    ms[-1] = 2600; frames += [Image.blend(full, whole, v) for v in (.33, .66)] + [whole]; ms += [70, 70, 1000]
     exif = Image.Exif(); exif[0x010E] = 'XOR me with the year of my first program: ' + bytes(c ^ ord('2020'[k % 4]) for k, c in enumerate(flags['hacker'].encode())).hex()
-    frames[0].save(out / 'chip.webp', save_all=True, append_images=frames[1:], duration=ms, loop=0, quality=62, method=4, exif=exif); whole.save(out / 'still.webp', quality=88, method=6, exif=exif); return frames
+    frames[0].save(out / 'chip.webp', save_all=True, append_images=frames[1:], duration=ms, loop=1, quality=62, method=4, exif=exif); whole.save(out / 'still.webp', quality=88, method=6, exif=exif); return frames
 
 
 def strips(im, ps, out):
@@ -53,6 +53,9 @@ def main(scratch, answers):
     ims = {k: ims[k] for k in microscope.LAYERS}; film(ims['code'], ps, out, flags); strips(ims['code'], ps, out); print('film and strips', flush=True)
     print(microscope.build(out / 'scope', ps, ims, flags), 'views of', len(ps), 'programs', flush=True); print('pong: %d pages, %d pictures' % pong.build(out / 'pong', flags))
     (out / 'README.md').write_text(f'Every page here is one view of [my chip](scope/code-0-0-0.md) or one moment in [a game of Pong](pong/start.md). They are made by [these scripts]({microscope.HOME}).\n', 'utf8', newline='\n')
+    x1, y1 = chip.DIE[2:]; keep = lambda p: dict(name=p['name'], year=p['year'], lang=p['lang'], files=p['files'], box=p['box'], url=microscope.target(p), main=p['name'] in microscope.MAIN)
+    (out / 'programs.json').write_text(json.dumps(dict(programs=[keep(p) for p in ps], cat=dict(box=[x1 - 110, y1 - 100, x1, y1]), pages=dict(doodle=microscope.secret('doodle'), start=microscope.secret('start')))), 'utf8')
+    shutil.copy(HERE / 'app/index.html', out / 'index.html'); shutil.copy(HERE / 'fonts/SofiaSansCondensed.ttf', out / 'font.ttf'); (out / '.nojekyll').touch()
     mask = Image.new('L', (900, 120)); ImageDraw.Draw(mask).text((450, 60), flags['data'], 255, text(100, 700), anchor='mm'); ys, xs = np.nonzero(np.asarray(mask) > 128)
     (HERE / 'noise.csv').write_text('x,y\n' + ''.join(f'{xs[i]},{120 - ys[i]}\n' for i in np.random.default_rng(2020).choice(len(xs), 4000, replace=False)), 'utf8', newline='\n')
 

@@ -9,25 +9,19 @@ print(bytes(b ^ background[i % 3] for i, b in enumerate(data)))
 
 How to claim what it prints: HUNT.md
 -->
-<a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/still.webp"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/chip.webp" width="100%" alt="A microchip with the name Naveenkumar across the middle. The camera dives into it until the circuits turn out to be code, and stops at a line that says background blue."></picture></a>
+<a href="https://naveen2422008.github.io/NAVEEN2422008/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/still.webp"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/chip.webp" width="100%" alt="A microchip with the name Naveenkumar across the middle. The camera dives into it until the circuits turn out to be code, and stops at a line that says background blue."></picture></a>
 
-**This chip is made of my code.** Every block is a program I wrote or built on, in the order I made them, and the blue at the end is what my first one did. Its comment says to set the background to white.
+**This chip is made of my code, and it’s alive.** [Open it](https://naveen2422008.github.io/NAVEEN2422008/) to fly around, search it, and zoom in until you can read the programs. Every block is something I wrote or built on since 2020.
 
 I’m Naveenkumar, a second-year AI and ML student at Sathyabama Institute of Science and Technology. I’m looking for a remote internship.
 
 **[Visit my portfolio](https://naveenkumar-s.pages.dev)**, [read my resume](https://naveenkumar-s.pages.dev/resume/), [find me on LinkedIn](https://www.linkedin.com/in/naveenkumar-s-0b13a123a/) or [send me an email](mailto:naveenkumar.atur@gmail.com).
 
-## Put it under the microscope
-
-Click the chip to zoom in, steer with the arrows, or switch the layer. At full zoom you can read the code, and clicking it opens the program.
-
-<p><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/code/0-0-0.webp" width="33.3334%" align="top" alt="Zoom in here, column 1, row 1"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-1-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/code/0-1-0.webp" width="33.3334%" align="top" alt="Zoom in here, column 2, row 1"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-3-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/code/0-2-0.webp" width="33.3334%" align="top" alt="Zoom in here, column 3, row 1"></a><br><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-0-2.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/code/0-0-1.webp" width="33.3334%" align="top" alt="Zoom in here, column 1, row 2"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-1-2.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/code/0-1-1.webp" width="33.3334%" align="top" alt="Zoom in here, column 2, row 2"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-3-2.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/code/0-2-1.webp" width="33.3334%" align="top" alt="Zoom in here, column 3, row 2"></a><br><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/b-left-0.webp" width="16.6667%" align="top" alt="Move left (edge reached)"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/ab31eb9c6e.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/b-up-0.webp" width="16.6667%" align="top" alt="Move up (edge reached)"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/b-down-0.webp" width="16.6667%" align="top" alt="Move down (edge reached)"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/b-right-0.webp" width="16.6667%" align="top" alt="Move right (edge reached)"></a><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/b-out-0.webp" width="16.6667%" align="top" alt="Zoom out"><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-1-2-1.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/b-in-1.webp" width="16.6667%" align="top" alt="Zoom in"></a><br><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/c-code-1.webp" width="33.3334%" align="top" alt="All the code"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/comments-0-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/c-comments-0.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/age-0-0-0.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/scope/c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
-
 ## Play my first program
 
-I finished the Pong I started in 2020. Nothing is running here: every moment of the game is its own page, and each move is a link. Return the ball three times and see what happens to the background.
+I finished the Pong I started in 2020. Its comment says to set the background to white, and the next line paints it blue. Return the ball three times to fix it.
 
-<p><a href="https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/pong/start.md"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/pong/0.webp" width="100%" align="top" alt="Pong with two red paddles and a red ball on a bright blue background. Click to play."></a></p>
+<p><a href="https://naveen2422008.github.io/NAVEEN2422008/#pong"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/chip/pong/0.webp" width="100%" align="top" alt="Pong with two red paddles and a red ball on a bright blue background. Click to play."></a></p>
 
 ## Nine things are hidden here
 
@@ -41,7 +35,7 @@ There’s one for each kind of curious person. [How to claim one](HUNT.md).
 - **Hardware people:** Start at the white dot. Some pins are gold, some aren’t.
 - **Data people:** [noise.csv](noise.csv) isn’t noise.
 - **Designers:** Win at Pong. Is that white all the same white?
-- **Gamers:** The microscope’s arrows look switched off. Your thumbs know what to do.
+- **Gamers:** Open the chip and use your arrow keys. Your thumbs know the rest.
 - **Explorers:** Chip designers hide drawings where nobody looks. So did I.
 
 Nobody has found one yet.
@@ -60,4 +54,4 @@ Nobody has found one yet.
 
 These are the latest of [272 things I’ve built since 2020](https://naveenkumar-s.pages.dev/archive/).
 
-<sub>There’s no server and no JavaScript behind any of this. [One script](chip.py) draws the chip, [another](microscope.py) turns it into 1,239 linked pages, [a third](pong.py) works out every moment of Pong, and [a robot](hunt.py) checks the hunt. The chip shows part of each larger program, and lines that looked private are blacked out.</sub>
+<sub>[One script](chip.py) draws the chip and [one page](app/index.html) runs it, with no libraries. If you don’t like JavaScript, [this version](https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/scope/code-0-0-0.md) does the same thing with 1,239 linked pages, and [so does Pong](https://github.com/NAVEEN2422008/NAVEEN2422008/blob/chip/pong/start.md). The chip shows part of each larger program, and lines that looked private are blacked out.</sub>
