@@ -1,0 +1,11 @@
+<p><a href="https://naveenkumar-s.pages.dev/work/unbound-vit/"><img src="comments/3-18-13.webp" width="33.3334%" align="top" alt="Open unbound_vit"></a><a href="https://naveenkumar-s.pages.dev/work/unbound-vit/"><img src="comments/3-19-13.webp" width="33.3334%" align="top" alt="Open unbound_vit"></a><a href="https://naveenkumar-s.pages.dev/work/mle/"><img src="comments/3-20-13.webp" width="33.3334%" align="top" alt="Open mle"></a><br><a href="https://naveenkumar-s.pages.dev/work/sathya-assist/"><img src="comments/3-18-14.webp" width="33.3334%" align="top" alt="Open Sathya-Assist"></a><a href="https://naveenkumar-s.pages.dev/work/sathya-assist/"><img src="comments/3-19-14.webp" width="33.3334%" align="top" alt="Open Sathya-Assist"></a><a href="https://naveenkumar-s.pages.dev/work/sathya-assist/"><img src="comments/3-20-14.webp" width="33.3334%" align="top" alt="Open Sathya-Assist"></a><br><a href="comments-3-17-13.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-18-12.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-18-14.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-19-13.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-8-6.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-18-13.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-18-13.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-18-13.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [Sathya-Assist](https://naveenkumar-s.pages.dev/work/sathya-assist/), 2026, Python
+- [unbound_vit](https://naveenkumar-s.pages.dev/work/unbound-vit/), 2026, Python
+- [mle](https://naveenkumar-s.pages.dev/work/mle/), 2026, Python
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

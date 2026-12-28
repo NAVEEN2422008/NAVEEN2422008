@@ -1,0 +1,14 @@
+<p><a href="https://editor.p5js.org/naveenkumar.atur/sketches/l60ChX-Is"><img src="comments/3-17-1.webp" width="33.3334%" align="top" alt="Open Balloon buster  5"></a><a href="https://editor.p5js.org/naveenkumar.atur/sketches/4X-QMfxo9"><img src="comments/3-18-1.webp" width="33.3334%" align="top" alt="Open Trex  C-15"></a><a href="https://editor.p5js.org/naveenkumar.atur/sketches/R7w-jdds7"><img src="comments/3-19-1.webp" width="33.3334%" align="top" alt="Open Fruit Ninja-1"></a><br><a href="https://github.com/NAVEEN2422008/class-30-angry-birds-stage-3-class-30"><img src="comments/3-17-2.webp" width="33.3334%" align="top" alt="Open class-30-angry-birds-stage-3-class-30"></a><a href="https://github.com/NAVEEN2422008/class-33-angry-birds-stage-3-class-33"><img src="comments/3-18-2.webp" width="33.3334%" align="top" alt="Open class-33-angry-birds-stage-3-class-33"></a><a href="https://github.com/NAVEEN2422008/class-31-angry-birds-stage-3-class-31"><img src="comments/3-19-2.webp" width="33.3334%" align="top" alt="Open class-31-angry-birds-stage-3-class-31"></a><br><a href="comments-3-16-1.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-17-0.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-17-2.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-18-1.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-8-0.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-17-1.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-17-1.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-17-1.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [Trex  C-15](https://editor.p5js.org/naveenkumar.atur/sketches/4X-QMfxo9), 2020, JavaScript
+- [class-33-angry-birds-stage-3-class-33](https://github.com/NAVEEN2422008/class-33-angry-birds-stage-3-class-33), 2020, JavaScript
+- [Fruit Ninja-1](https://editor.p5js.org/naveenkumar.atur/sketches/R7w-jdds7), 2020, JavaScript
+- [class-31-angry-birds-stage-3-class-31](https://github.com/NAVEEN2422008/class-31-angry-birds-stage-3-class-31), 2020, JavaScript
+- [Balloon buster  5](https://editor.p5js.org/naveenkumar.atur/sketches/l60ChX-Is), 2020, JavaScript
+- [class-30-angry-birds-stage-3-class-30](https://github.com/NAVEEN2422008/class-30-angry-birds-stage-3-class-30), 2020, JavaScript
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

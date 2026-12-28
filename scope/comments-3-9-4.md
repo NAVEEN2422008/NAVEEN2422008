@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/class-5-trex-runner-gravity"><img src="comments/3-9-4.webp" width="33.3334%" align="top" alt="Open class-5-trex-runner-gravity"></a><a href="https://github.com/NAVEEN2422008/class-6-trex-runner-obstacles"><img src="comments/3-10-4.webp" width="33.3334%" align="top" alt="Open class-6-trex-runner-obstacles"></a><a href="https://github.com/NAVEEN2422008/class-7-trex-runner-scoring"><img src="comments/3-11-4.webp" width="33.3334%" align="top" alt="Open class-7-trex-runner-scoring"></a><br><a href="https://github.com/NAVEEN2422008/project-130-data-processing-viz"><img src="comments/3-9-5.webp" width="33.3334%" align="top" alt="Open project-130-data-processing-viz"></a><a href="https://github.com/NAVEEN2422008/project-133-pro-star-data-analysis"><img src="comments/3-10-5.webp" width="33.3334%" align="top" alt="Open project-133-pro-star-data-analysis"></a><a href="https://github.com/NAVEEN2422008/project-133-star-data-analysis"><img src="comments/3-11-5.webp" width="33.3334%" align="top" alt="Open project-133-star-data-analysis"></a><br><a href="comments-3-8-4.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-9-3.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-9-5.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-10-4.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-4-2.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-9-4.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-9-4.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-9-4.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [project-133-star-data-analysis](https://github.com/NAVEEN2422008/project-133-star-data-analysis), 2022, Python
+- [class-6-trex-runner-obstacles](https://github.com/NAVEEN2422008/class-6-trex-runner-obstacles), 2020, JavaScript
+- [class-5-trex-runner-gravity](https://github.com/NAVEEN2422008/class-5-trex-runner-gravity), 2020, JavaScript
+- [class-7-trex-runner-scoring](https://github.com/NAVEEN2422008/class-7-trex-runner-scoring), 2020, JavaScript
+- [project-133-pro-star-data-analysis](https://github.com/NAVEEN2422008/project-133-pro-star-data-analysis), 2022, Python
+- [project-130-data-processing-viz](https://github.com/NAVEEN2422008/project-130-data-processing-viz), 2022, Python
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

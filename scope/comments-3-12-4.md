@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/class-7-trex-runner-scoring"><img src="comments/3-12-4.webp" width="33.3334%" align="top" alt="Open class-7-trex-runner-scoring"></a><a href="https://github.com/NAVEEN2422008/class-9-apple-catcher"><img src="comments/3-13-4.webp" width="33.3334%" align="top" alt="Open class-9-apple-catcher"></a><a href="https://github.com/NAVEEN2422008/project-python-word-count-tool"><img src="comments/3-14-4.webp" width="33.3334%" align="top" alt="Open project-python-word-count-tool"></a><br><a href="https://github.com/NAVEEN2422008/project-134-data-plotting-analysis"><img src="comments/3-12-5.webp" width="33.3334%" align="top" alt="Open project-134-data-plotting-analysis"></a><a href="https://github.com/NAVEEN2422008/project-135-data-correlation"><img src="comments/3-13-5.webp" width="33.3334%" align="top" alt="Open project-135-data-correlation"></a><a href="https://github.com/NAVEEN2422008/project-136-star-map-api"><img src="comments/3-14-5.webp" width="33.3334%" align="top" alt="Open project-136-star-map-api"></a><br><a href="comments-3-11-4.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-12-3.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-12-5.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-13-4.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-5-2.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-12-4.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-12-4.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-12-4.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [class-9-apple-catcher](https://github.com/NAVEEN2422008/class-9-apple-catcher), 2020, JavaScript
+- [project-136-star-map-api](https://github.com/NAVEEN2422008/project-136-star-map-api), 2022, Python
+- [project-97-number-guessing-game](https://github.com/NAVEEN2422008/project-97-number-guessing-game), 2021, Python
+- [project-135-data-correlation](https://github.com/NAVEEN2422008/project-135-data-correlation), 2022, Python
+- [project-python-word-count-tool](https://github.com/NAVEEN2422008/project-python-word-count-tool), 2021, Python
+- [project-134-data-plotting-analysis](https://github.com/NAVEEN2422008/project-134-data-plotting-analysis), 2022, Python
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

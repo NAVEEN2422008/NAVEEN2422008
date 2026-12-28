@@ -1,0 +1,13 @@
+<p><a href="https://github.com/NAVEEN2422008/project-147-textures"><img src="code/3-3-6.webp" width="33.3334%" align="top" alt="Open project-147-textures"></a><a href="https://github.com/NAVEEN2422008/project-148-lights-shadows"><img src="code/3-4-6.webp" width="33.3334%" align="top" alt="Open project-148-lights-shadows"></a><a href="https://github.com/NAVEEN2422008/project-148-lights-shadows"><img src="code/3-5-6.webp" width="33.3334%" align="top" alt="Open project-148-lights-shadows"></a><br><a href="https://github.com/NAVEEN2422008/project-147-textures"><img src="code/3-3-7.webp" width="33.3334%" align="top" alt="Open project-147-textures"></a><a href="https://github.com/NAVEEN2422008/project-148-lights-shadows"><img src="code/3-4-7.webp" width="33.3334%" align="top" alt="Open project-148-lights-shadows"></a><a href="https://github.com/NAVEEN2422008/project-148-lights-shadows"><img src="code/3-5-7.webp" width="33.3334%" align="top" alt="Open project-148-lights-shadows"></a><br><a href="code-3-2-6.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="code-3-3-5.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="code-3-3-7.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="code-3-4-6.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="code-2-1-2.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-3-6.md"><img src="c-code-1.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-3-6.md"><img src="c-comments-0.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-3-6.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Amber is JavaScript, teal is Python, blue is TypeScript and React, and rust is HTML and CSS.
+
+In view:
+
+- [project-148-lights-shadows](https://github.com/NAVEEN2422008/project-148-lights-shadows), 2022, HTML and CSS
+- [project-147-textures](https://github.com/NAVEEN2422008/project-147-textures), 2022, HTML and CSS
+- [project-125-alphabet-handwriting-api](https://github.com/NAVEEN2422008/project-125-alphabet-handwriting-api), 2022, Python
+- [project-145-geometry-ar-vr](https://github.com/NAVEEN2422008/project-145-geometry-ar-vr), 2022, HTML and CSS
+- [project-121-opencv-video-filter](https://github.com/NAVEEN2422008/project-121-opencv-video-filter), 2021, Python
+
+[See the whole chip](code-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

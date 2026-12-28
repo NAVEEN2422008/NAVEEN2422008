@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/class-38-multiplayer-game-class-38"><img src="comments/3-3-3.webp" width="33.3334%" align="top" alt="Open class-38-multiplayer-game-class-38"></a><a href="https://github.com/NAVEEN2422008/class-38-multiplayer-game-class-38"><img src="comments/3-4-3.webp" width="33.3334%" align="top" alt="Open class-38-multiplayer-game-class-38"></a><a href="https://github.com/NAVEEN2422008/class-39-multiplayer-game-class-39"><img src="comments/3-5-3.webp" width="33.3334%" align="top" alt="Open class-39-multiplayer-game-class-39"></a><br><a href="https://github.com/NAVEEN2422008/class-20-memory-match-game"><img src="comments/3-3-4.webp" width="33.3334%" align="top" alt="Open class-20-memory-match-game"></a><a href="https://github.com/NAVEEN2422008/class-21-whack-a-mole-game"><img src="comments/3-4-4.webp" width="33.3334%" align="top" alt="Open class-21-whack-a-mole-game"></a><a href="https://github.com/NAVEEN2422008/class-22-platformer-game"><img src="comments/3-5-4.webp" width="33.3334%" align="top" alt="Open class-22-platformer-game"></a><br><a href="comments-3-2-3.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-3-2.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-3-4.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-4-3.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-1-1.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-3-3.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-3-3.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-3-3.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [class-38-multiplayer-game-class-38](https://github.com/NAVEEN2422008/class-38-multiplayer-game-class-38), 2020, JavaScript
+- [class-39-multiplayer-game-class-39](https://github.com/NAVEEN2422008/class-39-multiplayer-game-class-39), 2020, JavaScript
+- [class-20-memory-match-game](https://github.com/NAVEEN2422008/class-20-memory-match-game), 2020, JavaScript
+- [class-21-whack-a-mole-game](https://github.com/NAVEEN2422008/class-21-whack-a-mole-game), 2020, JavaScript
+- [class-22-platformer-game](https://github.com/NAVEEN2422008/class-22-platformer-game), 2020, JavaScript
+- [class-34-newtons-cradle-pro](https://github.com/NAVEEN2422008/class-34-newtons-cradle-pro), 2020, JavaScript
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

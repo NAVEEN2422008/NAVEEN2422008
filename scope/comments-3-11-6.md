@@ -1,0 +1,12 @@
+<p><a href="https://github.com/NAVEEN2422008/project-151-pro-vr"><img src="comments/3-11-6.webp" width="33.3334%" align="top" alt="Open project-151-pro-vr"></a><a href="https://github.com/NAVEEN2422008/project-152-pro-vr"><img src="comments/3-12-6.webp" width="33.3334%" align="top" alt="Open project-152-pro-vr"></a><a href="https://github.com/NAVEEN2422008/project-153-3d-parkour-sports"><img src="comments/3-13-6.webp" width="33.3334%" align="top" alt="Open project-153-3d-parkour-sports"></a><br><a href="https://github.com/NAVEEN2422008/project-151-pro-vr"><img src="comments/3-11-7.webp" width="33.3334%" align="top" alt="Open project-151-pro-vr"></a><a href="https://github.com/NAVEEN2422008/project-152-pro-vr"><img src="comments/3-12-7.webp" width="33.3334%" align="top" alt="Open project-152-pro-vr"></a><a href="https://github.com/NAVEEN2422008/project-153-3d-parkour-sports"><img src="comments/3-13-7.webp" width="33.3334%" align="top" alt="Open project-153-3d-parkour-sports"></a><br><a href="comments-3-10-6.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-11-5.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-11-7.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-12-6.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-5-2.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-11-6.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-11-6.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-11-6.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [project-152-pro-vr](https://github.com/NAVEEN2422008/project-152-pro-vr), 2022, JavaScript
+- [project-151-pro-vr](https://github.com/NAVEEN2422008/project-151-pro-vr), 2022, JavaScript
+- [project-153-3d-parkour-sports](https://github.com/NAVEEN2422008/project-153-3d-parkour-sports), 2022, JavaScript
+- [project-133-star-data-analysis](https://github.com/NAVEEN2422008/project-133-star-data-analysis), 2022, Python
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

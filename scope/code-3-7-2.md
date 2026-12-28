@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/class-8-monkey-runner-game"><img src="code/3-7-2.webp" width="33.3334%" align="top" alt="Open class-8-monkey-runner-game"></a><a href="https://editor.p5js.org/naveenkumar.atur/sketches/ZXS5FpwlD"><img src="code/3-8-2.webp" width="33.3334%" align="top" alt="Open monkey game"></a><a href="https://github.com/NAVEEN2422008/project-car-obstacle-game"><img src="code/3-9-2.webp" width="33.3334%" align="top" alt="Open project-car-obstacle-game"></a><br><a href="https://github.com/NAVEEN2422008/class-37-multiplayer-game-class-37"><img src="code/3-7-3.webp" width="33.3334%" align="top" alt="Open class-37-multiplayer-game-class-37"></a><a href="https://github.com/NAVEEN2422008/class-40-multiplayer-game-class-40"><img src="code/3-8-3.webp" width="33.3334%" align="top" alt="Open class-40-multiplayer-game-class-40"></a><a href="https://github.com/NAVEEN2422008/class-42-virtual-pet-feeding-stage-1"><img src="code/3-9-3.webp" width="33.3334%" align="top" alt="Open class-42-virtual-pet-feeding-stage-1"></a><br><a href="code-3-6-2.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="code-3-7-1.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="code-3-7-3.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="code-3-8-2.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="code-2-3-0.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-7-2.md"><img src="c-code-1.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-7-2.md"><img src="c-comments-0.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-7-2.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Amber is JavaScript, teal is Python, blue is TypeScript and React, and rust is HTML and CSS.
+
+In view:
+
+- [class-40-multiplayer-game-class-40](https://github.com/NAVEEN2422008/class-40-multiplayer-game-class-40), 2020, JavaScript
+- [class-8-monkey-runner-game](https://github.com/NAVEEN2422008/class-8-monkey-runner-game), 2020, JavaScript
+- [monkey game](https://editor.p5js.org/naveenkumar.atur/sketches/ZXS5FpwlD), 2020, JavaScript
+- [project-car-obstacle-game](https://github.com/NAVEEN2422008/project-car-obstacle-game), 2020, JavaScript
+- [class-42-virtual-pet-feeding-stage-1](https://github.com/NAVEEN2422008/class-42-virtual-pet-feeding-stage-1), 2020, JavaScript
+- [Fruit Ninja 2](https://editor.p5js.org/naveenkumar.atur/sketches/MVgxAk-4U), 2020, JavaScript
+
+[See the whole chip](code-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

@@ -1,0 +1,14 @@
+<p><a href="code-3-6-2.md"><img src="code/2-3-1.webp" width="33.3334%" align="top" alt="Zoom in here, column 1, row 1"></a><a href="code-3-8-2.md"><img src="code/2-4-1.webp" width="33.3334%" align="top" alt="Zoom in here, column 2, row 1"></a><a href="code-3-10-2.md"><img src="code/2-5-1.webp" width="33.3334%" align="top" alt="Zoom in here, column 3, row 1"></a><br><a href="code-3-6-4.md"><img src="code/2-3-2.webp" width="33.3334%" align="top" alt="Zoom in here, column 1, row 2"></a><a href="code-3-8-4.md"><img src="code/2-4-2.webp" width="33.3334%" align="top" alt="Zoom in here, column 2, row 2"></a><a href="code-3-10-4.md"><img src="code/2-5-2.webp" width="33.3334%" align="top" alt="Zoom in here, column 3, row 2"></a><br><a href="code-2-2-1.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="code-2-3-0.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="code-2-3-2.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="code-2-4-1.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="code-1-1-0.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><a href="code-3-8-3.md"><img src="b-in-1.webp" width="16.6667%" align="top" alt="Zoom in"></a><br><a href="code-2-3-1.md"><img src="c-code-1.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-2-3-1.md"><img src="c-comments-0.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-2-3-1.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 3 of 4.** Click the chip to go closer. Amber is JavaScript, teal is Python, blue is TypeScript and React, and rust is HTML and CSS.
+
+In view:
+
+- [class-41-multiplayer-game-class-41](https://github.com/NAVEEN2422008/class-41-multiplayer-game-class-41), 2020, JavaScript
+- [class-40-multiplayer-game-class-40](https://github.com/NAVEEN2422008/class-40-multiplayer-game-class-40), 2020, JavaScript
+- [class-37-multiplayer-game-class-37](https://github.com/NAVEEN2422008/class-37-multiplayer-game-class-37), 2020, JavaScript
+- [class-25-angry-birds-stage-2-5](https://github.com/NAVEEN2422008/class-25-angry-birds-stage-2-5), 2020, JavaScript
+- [Fruit Ninja 2](https://editor.p5js.org/naveenkumar.atur/sketches/MVgxAk-4U), 2020, JavaScript
+- [project-133-star-data-analysis](https://github.com/NAVEEN2422008/project-133-star-data-analysis), 2022, Python
+
+[See the whole chip](code-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

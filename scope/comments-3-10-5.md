@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/project-133-pro-star-data-analysis"><img src="comments/3-10-5.webp" width="33.3334%" align="top" alt="Open project-133-pro-star-data-analysis"></a><a href="https://github.com/NAVEEN2422008/project-133-star-data-analysis"><img src="comments/3-11-5.webp" width="33.3334%" align="top" alt="Open project-133-star-data-analysis"></a><a href="https://github.com/NAVEEN2422008/project-134-data-plotting-analysis"><img src="comments/3-12-5.webp" width="33.3334%" align="top" alt="Open project-134-data-plotting-analysis"></a><br><a href="https://github.com/NAVEEN2422008/project-150-3d-city-model"><img src="comments/3-10-6.webp" width="33.3334%" align="top" alt="Open project-150-3d-city-model"></a><a href="https://github.com/NAVEEN2422008/project-151-pro-vr"><img src="comments/3-11-6.webp" width="33.3334%" align="top" alt="Open project-151-pro-vr"></a><a href="https://github.com/NAVEEN2422008/project-152-pro-vr"><img src="comments/3-12-6.webp" width="33.3334%" align="top" alt="Open project-152-pro-vr"></a><br><a href="comments-3-9-5.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-10-4.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-10-6.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-11-5.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-4-2.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-10-5.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-10-5.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-10-5.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [project-133-star-data-analysis](https://github.com/NAVEEN2422008/project-133-star-data-analysis), 2022, Python
+- [project-151-pro-vr](https://github.com/NAVEEN2422008/project-151-pro-vr), 2022, JavaScript
+- [project-152-pro-vr](https://github.com/NAVEEN2422008/project-152-pro-vr), 2022, JavaScript
+- [project-134-data-plotting-analysis](https://github.com/NAVEEN2422008/project-134-data-plotting-analysis), 2022, Python
+- [project-133-pro-star-data-analysis](https://github.com/NAVEEN2422008/project-133-pro-star-data-analysis), 2022, Python
+- [project-150-3d-city-model](https://github.com/NAVEEN2422008/project-150-3d-city-model), 2022, HTML and CSS
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

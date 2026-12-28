@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/class-17-car-racing-game"><img src="comments/3-21-3.webp" width="33.3334%" align="top" alt="Open class-17-car-racing-game"></a><a href="https://github.com/NAVEEN2422008/class-18-whack-a-ghost"><img src="comments/3-22-3.webp" width="33.3334%" align="top" alt="Open class-18-whack-a-ghost"></a><a href="https://github.com/NAVEEN2422008/class-18-whack-a-ghost"><img src="comments/3-23-3.webp" width="33.3334%" align="top" alt="Open class-18-whack-a-ghost"></a><br><a href="https://github.com/NAVEEN2422008/med.mod.men"><img src="comments/3-21-4.webp" width="33.3334%" align="top" alt="Open med.mod.men"></a><a href="https://github.com/NAVEEN2422008/project-corr-coffee-cool-drinks-correlation"><img src="comments/3-22-4.webp" width="33.3334%" align="top" alt="Open project-corr-coffee-cool-drinks-correlation"></a><a href="https://github.com/NAVEEN2422008/project-corr-coffee-cool-drinks-correlation"><img src="comments/3-23-4.webp" width="33.3334%" align="top" alt="Open project-corr-coffee-cool-drinks-correlation"></a><br><a href="comments-3-20-3.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-21-2.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-21-4.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><img src="b-right-0.webp" width="16.6667%" align="top" alt="Move right (edge reached)"><a href="comments-2-9-1.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-21-3.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-21-3.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-21-3.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [class-17-car-racing-game](https://github.com/NAVEEN2422008/class-17-car-racing-game), 2020, JavaScript
+- [class-18-whack-a-ghost](https://github.com/NAVEEN2422008/class-18-whack-a-ghost), 2020, JavaScript
+- [med.mod.men](https://github.com/NAVEEN2422008/med.mod.men), 2021, Python
+- [project-corr-coffee-cool-drinks-correlation](https://github.com/NAVEEN2422008/project-corr-coffee-cool-drinks-correlation), 2021, Python
+- [class-32-angry-birds-stage-3-class-32](https://github.com/NAVEEN2422008/class-32-angry-birds-stage-3-class-32), 2020, JavaScript
+- [class-35-pendulum-physics](https://github.com/NAVEEN2422008/class-35-pendulum-physics), 2020, JavaScript
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/class-22-platformer-game"><img src="comments/3-5-4.webp" width="33.3334%" align="top" alt="Open class-22-platformer-game"></a><a href="https://github.com/NAVEEN2422008/class-23-bubble-catcher"><img src="comments/3-6-4.webp" width="33.3334%" align="top" alt="Open class-23-bubble-catcher"></a><a href="https://github.com/NAVEEN2422008/class-24-brick-breaker-game"><img src="comments/3-7-4.webp" width="33.3334%" align="top" alt="Open class-24-brick-breaker-game"></a><br><a href="https://github.com/NAVEEN2422008/project-125-alphabet-handwriting-api"><img src="comments/3-5-5.webp" width="33.3334%" align="top" alt="Open project-125-alphabet-handwriting-api"></a><a href="https://github.com/NAVEEN2422008/project-126-alphabet-image-uploader-expo"><img src="comments/3-6-5.webp" width="33.3334%" align="top" alt="Open project-126-alphabet-image-uploader-expo"></a><a href="https://github.com/NAVEEN2422008/project-127-web-scraping-extraction"><img src="comments/3-7-5.webp" width="33.3334%" align="top" alt="Open project-127-web-scraping-extraction"></a><br><a href="comments-3-4-4.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-5-3.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-5-5.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-6-4.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-2-2.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-5-4.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-5-4.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-5-4.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [class-22-platformer-game](https://github.com/NAVEEN2422008/class-22-platformer-game), 2020, JavaScript
+- [class-23-bubble-catcher](https://github.com/NAVEEN2422008/class-23-bubble-catcher), 2020, JavaScript
+- [project-126-alphabet-image-uploader-expo](https://github.com/NAVEEN2422008/project-126-alphabet-image-uploader-expo), 2022, JavaScript
+- [class-24-brick-breaker-game](https://github.com/NAVEEN2422008/class-24-brick-breaker-game), 2020, JavaScript
+- [project-127-web-scraping-extraction](https://github.com/NAVEEN2422008/project-127-web-scraping-extraction), 2022, Python
+- [project-125-alphabet-handwriting-api](https://github.com/NAVEEN2422008/project-125-alphabet-handwriting-api), 2022, Python
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).

@@ -1,0 +1,14 @@
+<p><a href="https://github.com/NAVEEN2422008/clock"><img src="comments/3-14-3.webp" width="33.3334%" align="top" alt="Open clock"></a><a href="https://github.com/NAVEEN2422008/class-1-first-p5-shapes"><img src="comments/3-15-3.webp" width="33.3334%" align="top" alt="Open class-1-first-p5-shapes"></a><a href="https://github.com/NAVEEN2422008/class-11-bouncing-balls-arrays"><img src="comments/3-16-3.webp" width="33.3334%" align="top" alt="Open class-11-bouncing-balls-arrays"></a><br><a href="https://github.com/NAVEEN2422008/project-python-word-count-tool"><img src="comments/3-14-4.webp" width="33.3334%" align="top" alt="Open project-python-word-count-tool"></a><a href="https://github.com/NAVEEN2422008/project-swap-variable-swapping"><img src="comments/3-15-4.webp" width="33.3334%" align="top" alt="Open project-swap-variable-swapping"></a><a href="https://github.com/NAVEEN2422008/project-techar-link1-teacher-class-links"><img src="comments/3-16-4.webp" width="33.3334%" align="top" alt="Open project-techar-link1-teacher-class-links"></a><br><a href="comments-3-13-3.md"><img src="b-left-1.webp" width="16.6667%" align="top" alt="Move left"></a><a href="comments-3-14-2.md"><img src="b-up-1.webp" width="16.6667%" align="top" alt="Move up"></a><a href="comments-3-14-4.md"><img src="b-down-1.webp" width="16.6667%" align="top" alt="Move down"></a><a href="comments-3-15-3.md"><img src="b-right-1.webp" width="16.6667%" align="top" alt="Move right"></a><a href="comments-2-6-1.md"><img src="b-out-1.webp" width="16.6667%" align="top" alt="Zoom out"></a><img src="b-in-0.webp" width="16.6667%" align="top" alt="Zoom in"><br><a href="code-3-14-3.md"><img src="c-code-0.webp" width="33.3334%" align="top" alt="All the code"></a><a href="comments-3-14-3.md"><img src="c-comments-1.webp" width="33.3334%" align="top" alt="Only the comments"></a><a href="age-3-14-3.md"><img src="c-age-0.webp" width="33.3334%" align="top" alt="Coloured by age"></a></p>
+
+**Zoom 4 of 4.** Click any code to open the program it belongs to. Everything is dimmed except what I wrote for people to read.
+
+In view:
+
+- [clock](https://github.com/NAVEEN2422008/clock), 2020, JavaScript
+- [class-11-bouncing-balls-arrays](https://github.com/NAVEEN2422008/class-11-bouncing-balls-arrays), 2020, JavaScript
+- [class-1-first-p5-shapes](https://github.com/NAVEEN2422008/class-1-first-p5-shapes), 2020, JavaScript
+- [project-techar-link1-teacher-class-links](https://github.com/NAVEEN2422008/project-techar-link1-teacher-class-links), 2021, HTML and CSS
+- [project-python-word-count-tool](https://github.com/NAVEEN2422008/project-python-word-count-tool), 2021, Python
+- [project-swap-variable-swapping](https://github.com/NAVEEN2422008/project-swap-variable-swapping), 2021, Python
+
+[See the whole chip](comments-0-0-0.md), or go [back to my profile](https://github.com/NAVEEN2422008).
