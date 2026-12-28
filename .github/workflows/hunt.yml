@@ -1,0 +1,33 @@
+name: Check the hunt
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: '25 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: hunt   # every run checks all open claims, so a skipped run loses nothing
+jobs:
+  check:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'found:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FLAGS: ${{ secrets.FLAGS }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 hunt.py
+      - name: Save the list
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md found.json
+          git diff --cached --quiet || { git commit -qm 'Update the finders'; git pull -q --rebase; git push -q; }
+      - run: python3 hunt.py --reply
+      - name: Nothing to see here
+        run: python3 -c "import base64, json, os; print('200 OK. All quiet.', base64.b64encode(json.loads(os.environ['FLAGS'])['devops'].encode()).decode())"
