@@ -14,7 +14,7 @@ LANG = {'JavaScript': (232, 164, 62), 'Python': (52, 176, 146), 'TypeScript and 
 AGE = {2020: (96, 74, 190), 2021: (150, 70, 186), 2022: (204, 70, 150), 2023: (232, 88, 100), 2024: (244, 126, 62), 2025: (250, 176, 52), 2026: (252, 236, 130)}
 EXT = {'py': 'Python', 'ipynb': 'Python', 'js': 'JavaScript', 'jsx': 'TypeScript and React', 'ts': 'TypeScript and React', 'tsx': 'TypeScript and React', 'html': 'HTML and CSS', 'css': 'HTML and CSS'}
 TOKEN = re.compile(r'(?P<c>//.*|/\*.*|(?<![\w"\'&])#(?![0-9a-fA-F]{3,8}\b).*|<!--.*|^\s*\*.*)|(?P<s>"[^"]*"|\'[^\']*\'|`[^`]*`)|(?P<k>\b(?:function|var|let|const|if|else|for|while|return|class|def|import|from|export|default|new|async|await|try|except|catch|with|as|in|not|and|or|None|True|False|true|false|null|this|self)\b)|(?P<w>[\w.]+)|(?P<o>[^\s\w]+)')
-PRIVATE = re.compile(r'AIza|eyJ[\w-]{15}|gh[pousr]_|(?i:passw|secret|token|api.?key|appid|credential|mongodb|private.?key|phone|whatsapp|address)|[\w.+-]+@[\w-]+\.\w|://[^/\s"]*:[^/\s"]*@|\d[\d\s-]{8,}\d|(?=[A-Za-z0-9+/_-]*[A-Z])(?=[A-Za-z0-9+/_-]*[a-z])(?=[A-Za-z0-9+/_-]*\d)[A-Za-z0-9+/_-]{28,}')
+PRIVATE = re.compile(r'AIza|eyJ[\w-]{15}|gh[pousr]_|(?i:passw|secret|token|api.?key|appid|credential|mongodb|private.?key|phone|whatsapp|address)|[\w.+-]+@[\w-]+\.\w|://[^/\s"]*:[^/\s"]*@|\d[\d\s-]{8,}\d|\b[0-9a-fA-F]{24,}\b|(?i:\bpwd\b|bearer|\bsk-\w|AKIA|\bkey["\']?\s*[:=]\s*["\'][^"\'_ ]{16,}["\'])|(?=[A-Za-z0-9+/_-]*[A-Z])(?=[A-Za-z0-9+/_-]*[a-z])(?=[A-Za-z0-9+/_-]*\d)[A-Za-z0-9+/_-]{28,}')
 SKIPFILE = re.compile(r'(?i)member|team|contact|seed|student|people|faculty|config|\.env|test|attendance|\.ya?ml$')
 
 

@@ -18,7 +18,7 @@ def test_doodle_sits_in_its_tile():
     x, y = chip.DIE[2] - 94, chip.DIE[3] - 86; assert {(a // ms.T, b // ms.T) for a in (x, x + 86) for b in (y, y + 62)} == {ms.DOODLE}
 
 def test_private_lines_are_hidden():
-    for l in ('apiKey: "AIzaSyD1234567890"', 'mail = "a@b.com"', 'call 98765 43210', 'db = "mongodb://u:p@host"', 'password = "hunter22"', 'k = "a8Fj3kd9Sk2Lq0Zx7Vb5Nm1Qw4Er"'): assert chip.PRIVATE.search(l), l
+    for l in ('apiKey: "AIzaSyD1234567890"', 'mail = "a@b.com"', 'call 98765 43210', 'db = "mongodb://u:p@host"', 'password = "hunter22"', 'id = "9f86d081884c7d659a2feaa0c55ad015"', 'pwd = "x"', 'k = "a8Fj3kd9Sk2Lq0Zx7Vb5Nm1Qw4Er"'): assert chip.PRIVATE.search(l), l
     for l in ('playerPaddle.yPosition = mouseY;', 'HAND_CONNECTIONS = [', 'min_hand_detection_confidence=0.7,'): assert not chip.PRIVATE.search(l), l
 
 def test_pong():
