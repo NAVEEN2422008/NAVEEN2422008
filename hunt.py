@@ -7,10 +7,11 @@ from pathlib import Path
 HERE = Path(__file__).parent; STATE = HERE / 'found.json'; REPO = 'NAVEEN2422008/NAVEEN2422008'
 KINDS = {  # who it is for, and a nudge
     'coder': ('Coders', 'Read the source of this page. My oldest bug is still in it.'),
-    'hacker': ('Hackers', 'The film at the top carries more than a picture.'),
+    'hacker': ('Hackers', 'The processor is a picture inside a picture. The inner one remembers something.'),
     'devops': ('DevOps', 'A robot keeps this list. Does anyone read its logs?'),
     'git': ('Git people', 'A clone doesn’t bring you everything. Take note.'),
     'hardware': ('Hardware people', 'Start at the white dot. Some pins are gold, some aren’t.'),
+    'maker': ('Makers', 'The power light is spelling a word. Put it in `NK{}`, in capitals.'),
     'data': ('Data people', '[noise.csv](noise.csv) isn’t noise.'),
     'designer': ('Designers', 'Win at Pong. Is that white all the same white?'),
     'gamer': ('Gamers', 'Open the chip and use your arrow keys. Your thumbs know the rest.'),
