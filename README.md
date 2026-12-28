@@ -1,75 +1,24 @@
-<a href="https://naveenkumar-s.pages.dev">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/desk.webp">
-    <img src="media/journey.webp" width="100%" alt="A handmade miniature island on a desk. A small white ball escapes from a Pong arcade machine and hops past a phone, an outdoor cinema, paper boats and six project models, then lights a broken street lamp at night.">
-  </picture>
-</a>
+<a href="https://naveenkumar-s.pages.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/still.webp"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/sun.webp" width="100%" alt="The name Naveenkumar standing on the edge of the real Sun, filmed by NASA over two days. Loops of plasma rise in front of the letters, and a line underneath draws the Sun’s X-ray brightness over the same hours."></picture></a>
 
-# I’m Naveenkumar. I’ve built 272 things since 2020.
+**This is the real Sun, and it changes every day.** NASA filmed it over two days. The line underneath is its X-ray brightness over the same hours, so when it jumps, look for the flash. C, M and X mark stronger and stronger flares.
 
-Games, apps and AI. I’m a second-year AI and ML student at Sathyabama Institute of Science and Technology, looking for a remote internship.
+I’m Naveenkumar, a second-year AI and ML student at Sathyabama Institute of Science and Technology. One of my projects tries to see those flares coming. I’m looking for a remote internship.
 
-**[Follow the ball around my desk](https://naveenkumar-s.pages.dev)**, [read my resume](https://naveenkumar-s.pages.dev/resume/), or [send me an email](mailto:naveenkumar.atur@gmail.com).
+**[Visit my portfolio](https://naveenkumar-s.pages.dev)**, [read my resume](https://naveenkumar-s.pages.dev/resume/), [find me on LinkedIn](https://www.linkedin.com/in/naveenkumar-s-0b13a123a/) or [send me an email](mailto:naveenkumar.atur@gmail.com).
 
-## Six projects on the desk
+## Six projects, six kinds of light
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://naveenkumar-s.pages.dev/work/mle/"><img src="media/mle.webp" width="100%" alt="Paper mountains shaped like the X-ray curve of a real solar flare"></a>
-      <h3>Solar flare early warning</h3>
-      <p>Lines up X-ray readings from ISRO’s Aditya-L1 and NOAA’s GOES satellites, and tries to warn of a solar flare before it peaks.</p>
-      <p>Only four of the biggest flares are in the data, and it raises too many false alarms to rely on yet.</p>
-      <p><a href="https://github.com/NAVEEN2422008/mle">See the code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://naveenkumar-s.pages.dev/work/sathya-assist/"><img src="media/sathya-assist.webp" width="100%" alt="A wooden notice board with a campus chat pinned to it"></a>
-      <h3>Campus question answering</h3>
-      <p>Answers students’ questions from official university circulars and cites the page it used. Requests for private data are refused.</p>
-      <p>Built with the Microsoft Club AI/ML subgroup.</p>
-      <p><a href="https://github.com/NAVEEN2422008/Sathya-Assist">See the code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://naveenkumar-s.pages.dev/work/unbound-vit/"><img src="media/unbound-vit.webp" width="100%" alt="A small shop with stacks of coins getting shorter in front of it"></a>
-      <h3>FINRES, loan distress warning</h3>
-      <p>Helps bank officers spot small businesses heading for trouble, early enough to restructure a loan instead of writing it off.</p>
-      <p>A prototype. The companies in it are made up.</p>
-      <p><a href="https://github.com/NAVEEN2422008/unbound_vit">See the code</a></p>
-    </td>
-    <td valign="top">
-      <a href="https://naveenkumar-s.pages.dev/work/waste-intelligence/"><img src="media/waste-intelligence.webp" width="100%" alt="A sorting belt above six coloured bins"></a>
-      <h3>Waste sorting and forecasting</h3>
-      <p>Sorts photos of waste into six types, and sends anything it is less than 80% sure about to a person.</p>
-      <p>It also forecasts collection demand, using simulated city data.</p>
-      <p><a href="https://github.com/NAVEEN2422008/waste-intelligence">See the code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://naveenkumar-s.pages.dev/work/ctf-agent/"><img src="media/ctf-agent.webp" width="100%" alt="A small stone fort at night with nine lamps along its walls"></a>
-      <h3>Security practice agent</h3>
-      <p>Runs capture-the-flag exercises in a sandbox, with a controller that hands work to specialist agents.</p>
-      <p>For exercises only. The public copy is configuration and notes, with no keys.</p>
-      <p><a href="https://github.com/NAVEEN2422008/ctf-agent">See the code</a></p>
-    </td>
-    <td valign="top">
-      <a href="https://naveenkumar-s.pages.dev/work/cit-civic-pulse/"><img src="media/cit-civic-pulse.webp" width="100%" alt="A street at night with its lamp switched on"></a>
-      <h3>CivicPulse</h3>
-      <p>Lets people in Tamil Nadu report potholes and broken streetlights by speaking Tamil, even offline.</p>
-      <p>A student prototype, not connected to any government service.</p>
-      <p><a href="https://github.com/NAVEEN2422008/cit_civic_pluse">See the code</a></p>
-    </td>
-  </tr>
-</table>
+Each band is the same Sun in a different ultraviolet wavelength. Pick one to open the project.
 
-## Where it started
+<p><a href="https://naveenkumar-s.pages.dev/work/mle/"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/mle.webp" width="100%" align="top" alt="Solar flare early warning: tries to warn of a flare before it peaks"></a><a href="https://naveenkumar-s.pages.dev/work/sathya-assist/"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/sathya-assist.webp" width="100%" align="top" alt="Campus answers, cited from official circulars"></a><a href="https://naveenkumar-s.pages.dev/work/unbound-vit/"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/unbound-vit.webp" width="100%" align="top" alt="FINRES: spots loans in trouble early"></a><a href="https://naveenkumar-s.pages.dev/work/waste-intelligence/"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/waste-intelligence.webp" width="100%" align="top" alt="Waste sorting: six types, and it asks when unsure"></a><a href="https://naveenkumar-s.pages.dev/work/ctf-agent/"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/ctf-agent.webp" width="100%" align="top" alt="Security practice agent: runs hacking exercises in a sandbox"></a><a href="https://naveenkumar-s.pages.dev/work/cit-civic-pulse/"><img src="https://raw.githubusercontent.com/NAVEEN2422008/NAVEEN2422008/live/civic-pulse.webp" width="100%" align="top" alt="CivicPulse: report a pothole by speaking Tamil"></a></p>
 
-My first game was Pong, on 26 July 2020. My comment said to set the background to white. The next line painted it blue, and I left it that way. [Play the original](https://naveenkumar-s.pages.dev/sandbox/p5/Wa9d2Ta4u).
+- **[Solar flare early warning](https://github.com/NAVEEN2422008/mle)** lines up X-ray readings from ISRO’s Aditya-L1 and NOAA’s GOES satellites. Only four of the biggest flares are in the data, and it raises too many false alarms to rely on yet.
+- **[Campus answers](https://github.com/NAVEEN2422008/Sathya-Assist)** replies to students from official university circulars, cites the page, and refuses requests for private data. Built with the Microsoft Club AI/ML subgroup.
+- **[FINRES](https://github.com/NAVEEN2422008/unbound_vit)** helps bank officers spot small businesses heading for trouble. It’s a prototype, and the companies in it are made up.
+- **[Waste sorting](https://github.com/NAVEEN2422008/waste-intelligence)** sorts photos into six types and sends anything it is less than 80% sure about to a person. Its demand forecasts use simulated city data.
+- **[Security practice agent](https://github.com/NAVEEN2422008/ctf-agent)** hands capture-the-flag exercises to specialist agents. The public copy is configuration and notes, with no keys.
+- **[CivicPulse](https://github.com/NAVEEN2422008/cit_civic_pluse)** lets people in Tamil Nadu report broken streets by speaking, even offline. It’s a student prototype, not connected to any government service.
 
-<a href="https://naveenkumar-s.pages.dev/archive/"><img src="media/archive.webp" width="100%" alt="A wooden tray holding 272 painted blocks, coloured by year"></a>
+These are the latest of [272 things I’ve built since 2020](https://naveenkumar-s.pages.dev/archive/), starting with [a game of Pong](https://naveenkumar-s.pages.dev/sandbox/p5/Wa9d2Ta4u).
 
-One block for everything I’ve saved since, coloured by year: class exercises, drafts and repeats included. [Search all 272](https://naveenkumar-s.pages.dev/archive/).
-
-[LinkedIn](https://www.linkedin.com/in/naveenkumar-s-0b13a123a/) and [email](mailto:naveenkumar.atur@gmail.com) are the best ways to reach me.
+<sub>[One script](sun.py) rebuilds this page every morning. In the film the Sun is turned on its side, so its eastern edge faces up. Sun images courtesy of NASA/SDO and the AIA, EVE, and HMI science teams. X-ray data from NOAA’s Space Weather Prediction Center.</sub>
