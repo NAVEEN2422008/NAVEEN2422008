@@ -7,7 +7,7 @@
 
 # I’m Naveenkumar. I’ve built 272 things since 2020.
 
-Games, apps and AI, made in Chennai. I’m a second-year AI and ML student at Sathyabama Institute of Science and Technology, looking for a remote internship.
+Games, apps and AI. I’m a second-year AI and ML student at Sathyabama Institute of Science and Technology, looking for a remote internship.
 
 **[Follow the ball around my desk](https://naveenkumar-s.pages.dev)**, [read my resume](https://naveenkumar-s.pages.dev/resume/), or [send me an email](mailto:naveenkumar.atur@gmail.com).
 
